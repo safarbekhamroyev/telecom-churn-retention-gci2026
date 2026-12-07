@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+data/*.csv
+!data/sample_*.csv
+*.pkl
+*.joblib
+.ipynb_checkpoints/
+.vscode/
+.DS_Store

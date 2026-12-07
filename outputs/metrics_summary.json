@@ -1,0 +1,17 @@
+{
+  "model": "Soft-Voting Ensemble (LightGBM + CatBoost + RandomForest)",
+  "validation_metrics": {
+    "roc_auc": 0.6582,
+    "pr_auc": 0.2136,
+    "f1_at_0_35": 0.0668
+  },
+  "top_3_percent_pilot": {
+    "top_pct": "Top 3%",
+    "contacts_per_100k": 3000,
+    "precision": 0.375,
+    "churn_capture_rate": 0.0932,
+    "campaign_cost_usd": 30000.0,
+    "net_profit_impact_usd": 40875.0,
+    "net_roi_pct": 136.25
+  }
+}
